@@ -42,7 +42,7 @@ export default function Status() {
         <li>سر المصادقة: {checks.authSecret ? "موجود" : "ناقص"}</li>
         <li>مفتاح التشفير: {checks.encryption ? "موجود" : "ناقص"}</li>
       </ul>
-      <p className="muted">ملاحظة يومية 2026-12-11: الموقع لا يزال في وضع المعاينة (previewMode: true). فحص /api/health يؤكد غياب DATABASE_URL و AUTH_SECRET و ENCRYPTION_KEY. صفحات /games و /fees و /deals تعطي 404 على النسخة الحية لأن آخر نشر أقدم من الكود الحالي. بعد إضافة المتغيرات على Vercel (فريق dosers-projects) وإعادة النشر من main، ستختفي الـ404 وتفعّل التسجيل والبيع. لا تضع أي أسرار في المستودع.</p>
+      <p className="muted">ملاحظة يومية 2026-12-12: الموقع لا يزال في وضع المعاينة (previewMode: true). فحص /api/health يؤكد غياب DATABASE_URL و AUTH_SECRET و ENCRYPTION_KEY. صفحات /games و /fees و /deals تعطي 404 على النسخة الحية لأن آخر نشر أقدم من الكود الحالي. بعد إضافة المتغيرات على Vercel (فريق dosers-projects) وإعادة النشر من main، ستختفي الـ404 وتفعّل التسجيل والبيع. لا تضع أي أسرار في المستودع.</p>
       <p><Link href="/setup">خطوات التفعيل</Link> · <Link href="/security">الحماية</Link> · <Link href="/changelog">سجل التطوير</Link></p>
       <button onClick={loadHealth} disabled={loading}>{loading ? "جار الفحص…" : "إعادة الفحص الآن"}</button>
     </main>
