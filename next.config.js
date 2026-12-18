@@ -2,6 +2,20 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        source: "/games",
+        destination: "/browse",
+        permanent: false
+      },
+      {
+        source: "/fees",
+        destination: "/status",
+        permanent: false
+      }
+    ];
+  },
   async headers() {
     return [
       {
