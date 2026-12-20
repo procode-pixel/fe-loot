@@ -13,6 +13,16 @@ const nextConfig = {
         source: "/fees",
         destination: "/status",
         permanent: false
+      },
+      {
+        source: "/deals",
+        destination: "/browse",
+        permanent: false
+      },
+      {
+        source: "/forgot-password",
+        destination: "/login",
+        permanent: false
       }
     ];
   },
