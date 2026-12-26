@@ -5,21 +5,6 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: "/games",
-        destination: "/browse",
-        permanent: false
-      },
-      {
-        source: "/fees",
-        destination: "/status",
-        permanent: false
-      },
-      {
-        source: "/deals",
-        destination: "/browse",
-        permanent: false
-      },
-      {
         source: "/forgot-password",
         destination: "/login",
         permanent: false
